@@ -1,0 +1,8 @@
+tensorflow==2.21.0
+xgboost
+numpy
+matplotlib
+scikit-learn
+pandas
+opencv-python
+opencv-stubs
