@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+.env/
+.venv/
+
+# Windows venv
+Lib/
+Scripts/
+Include/
+share/
+pyvenv.cfg
+
+# TensorFlow / Models
+*.h5
+*.keras
+saved_models/
+
+# Outputs
+outputs/
+predictions/
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
